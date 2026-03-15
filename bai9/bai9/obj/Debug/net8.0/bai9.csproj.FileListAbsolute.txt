@@ -1,0 +1,15 @@
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\bin\Debug\net8.0\bai9.exe
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\bin\Debug\net8.0\bai9.deps.json
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\bin\Debug\net8.0\bai9.runtimeconfig.json
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\bin\Debug\net8.0\bai9.dll
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\bin\Debug\net8.0\bai9.pdb
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.AssemblyInfoInputs.cache
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.AssemblyInfo.cs
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.csproj.CoreCompileInputs.cache
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.sourcelink.json
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.dll
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\refint\bai9.dll
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.pdb
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\bai9.genruntimeconfig.cache
+D:\HK225\CSHARP\GenericCollection\bai9\bai9\obj\Debug\net8.0\ref\bai9.dll
