@@ -1,0 +1,15 @@
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\bin\Debug\net8.0\bai6.exe
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\bin\Debug\net8.0\bai6.deps.json
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\bin\Debug\net8.0\bai6.runtimeconfig.json
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\bin\Debug\net8.0\bai6.dll
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\bin\Debug\net8.0\bai6.pdb
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.AssemblyInfoInputs.cache
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.AssemblyInfo.cs
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.csproj.CoreCompileInputs.cache
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.sourcelink.json
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.dll
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\refint\bai6.dll
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.pdb
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\bai6.genruntimeconfig.cache
+D:\HK225\CSHARP\GenericCollection\bai6\bai6\obj\Debug\net8.0\ref\bai6.dll
