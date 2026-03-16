@@ -13,24 +13,17 @@ namespace tuan11
             dsSinhVien.Add(new Student(2, "Tran Thi B"));
             dsSinhVien.Add(new Student(3, "Le Van C"));
 
-            Console.Write("Nhap ten sinh vien can tim: ");
-            string tenTimKiem = Console.ReadLine();
-            
-            var ketQua = dsSinhVien.FindAll(s => s.Name.Equals(tenTimKiem, StringComparison.OrdinalIgnoreCase));
+            int tongSo = dsSinhVien.Count;
 
-            Console.WriteLine("\nKet qua tim kiem:");
-            if (ketQua.Count > 0)
+            Console.WriteLine($"Tong so sinh vien hien co: {tongSo} nguoi.");
+
+            if (dsSinhVien.Count == 0)
             {
-                Console.WriteLine("{0,-10} {1,-20}", "ID", "Ho va Ten");
-                Console.WriteLine("-------------------------------");
-                foreach (var sv in ketQua)
-                {
-                    Console.WriteLine(sv.ToString());
-                }
+                Console.WriteLine("Danh sach dang trong!");
             }
             else
             {
-                Console.WriteLine("Khong tim thay sinh vien nao co ten: " + tenTimKiem);
+                Console.WriteLine("Danh sach da co du lieu.");
             }
 
             Console.ReadKey();
