@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{8F4D3260-A048-4498-8A44-17A4B96FFA16}|tuan11\\tuan11.csproj|d:\\hk225\\csharp\\genericcollection\\tuan11\\tuan11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8F4D3260-A048-4498-8A44-17A4B96FFA16}|tuan11\\tuan11.csproj|solutionrelative:tuan11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F4D3260-A048-4498-8A44-17A4B96FFA16}|tuan11\\tuan11.csproj|d:\\hk225\\csharp\\genericcollection\\tuan11\\tuan11\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F4D3260-A048-4498-8A44-17A4B96FFA16}|tuan11\\tuan11.csproj|solutionrelative:tuan11\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,13 +46,25 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\HK225\\CSHARP\\GenericCollection\\tuan11\\tuan11\\Student.cs",
+              "RelativeDocumentMoniker": "tuan11\\Student.cs",
+              "ToolTip": "D:\\HK225\\CSHARP\\GenericCollection\\tuan11\\tuan11\\Student.cs",
+              "RelativeToolTip": "tuan11\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T01:43:57.497Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\HK225\\CSHARP\\GenericCollection\\tuan11\\tuan11\\Program.cs",
               "RelativeDocumentMoniker": "tuan11\\Program.cs",
               "ToolTip": "D:\\HK225\\CSHARP\\GenericCollection\\tuan11\\tuan11\\Program.cs",
               "RelativeToolTip": "tuan11\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-16T01:42:59.649Z",
               "EditorCaption": ""

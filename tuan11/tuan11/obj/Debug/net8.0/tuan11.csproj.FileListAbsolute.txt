@@ -1,0 +1,15 @@
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\bin\Debug\net8.0\tuan11.exe
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\bin\Debug\net8.0\tuan11.deps.json
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\bin\Debug\net8.0\tuan11.runtimeconfig.json
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\bin\Debug\net8.0\tuan11.dll
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\bin\Debug\net8.0\tuan11.pdb
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.AssemblyInfoInputs.cache
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.AssemblyInfo.cs
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.csproj.CoreCompileInputs.cache
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.sourcelink.json
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.dll
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\refint\tuan11.dll
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.pdb
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\tuan11.genruntimeconfig.cache
+D:\HK225\CSHARP\GenericCollection\tuan11\tuan11\obj\Debug\net8.0\ref\tuan11.dll
