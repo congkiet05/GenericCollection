@@ -8,18 +8,18 @@ namespace tuan11
 {
     internal class Student
     {
-        public int Id;
         public String Name;
+        public double Score; 
 
-        public Student(int id, String name)
+        public Student(String name, double score)
         {
-            Id = id;
-            Name = name;
+            this.Name = name;
+            this.Score = score;
         }
 
-        public override string ToString()
+        public void ShowInfo()
         {
-            return $"Id: {Id}, Name: {Name}";
+            Console.WriteLine("Name: {0}, Score: {1}", Name, Score);
         }
     }
 }
