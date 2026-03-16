@@ -1,4 +1,6 @@
-﻿namespace tuan11
+﻿using System;
+
+namespace tuan11
 {
     internal class Program
     {
@@ -16,7 +18,7 @@
 
             foreach (Student sv in dsSinhVien)
             {
-                sv.ToString();
+                Console.WriteLine(sv.ToString());
             }
 
             Console.ReadKey();
