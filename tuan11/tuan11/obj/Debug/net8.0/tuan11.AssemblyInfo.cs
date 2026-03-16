@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tuan11")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ea62dc54d56c533d7692e0bf605d0a570c1fac8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03d03a185aff76d3ece87b0c48f126885b614a4a")]
 [assembly: System.Reflection.AssemblyProductAttribute("tuan11")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tuan11")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
